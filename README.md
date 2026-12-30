@@ -23,9 +23,15 @@ Git and GitHub
 Learning Approach
 
 Each topic includes:
+
 Theory and technical explanations
+
 Practical network labs
+
 Network topology diagrams
+
 Configuration and testing
+
 Troubleshooting exercises
+
 Lab documentation
