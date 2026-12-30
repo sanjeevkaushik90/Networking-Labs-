@@ -1,103 +1,78 @@
-# Topic 01 — Networking Fundamentals: Lab Notes
+# Topic 01 — Networking Fundamentals
 
-## 1. What is a Network?
+## Overview
 
-A network is a group of two or more devices connected together to exchange data and share resources.
+This topic focuses on the fundamental concepts of computer networking and how devices communicate with each other.
 
-A network does not necessarily require an internet connection.
+The purpose of this lab was to understand network architecture, networking devices, IP addressing, MAC addressing, network protocols, and basic communication between devices.
 
-## 2. Network Models
+## Learning Objectives
 
-### OSI Model
+- Understand computer networks and their purpose.
+- Understand LAN, WAN, and the Internet.
+- Learn the difference between IP addresses and MAC addresses.
+- Understand the OSI and TCP/IP models.
+- Understand the role of routers, switches, and end devices.
+- Learn about Ethernet frames and IP packets.
+- Understand ARP, DHCP, DNS, TCP, and UDP.
+- Understand how data travels across networks.
+- Perform basic network troubleshooting.
 
-| Layer | Name | Main Function |
+## Practical Lab — Building a Two-LAN Network
+
+### Objective
+
+Build a small network using a router, two switches, and four PCs. Configure IP addressing and DHCP, then test communication between devices in the same and different networks.
+
+### Network Devices
+
+- 1 Cisco ISR 4431 Router
+- 2 Cisco 2960 Switches
+- 4 PCs
+- Ethernet cables
+
+### Network Topology
+
+[Insert topology.png here]
+
+### IP Addressing
+
+| Network | Network Address | Default Gateway |
 |---|---|---|
-| 7 | Application | Network services for applications |
-| 6 | Presentation | Data formatting and encryption |
-| 5 | Session | Manages communication sessions |
-| 4 | Transport | End-to-end data delivery |
-| 3 | Network | Logical addressing and routing |
-| 2 | Data Link | Frames and MAC addressing |
-| 1 | Physical | Transmission of bits |
+| LAN 1 | 192.168.0.0/24 | 192.168.0.1 |
+| LAN 2 | 192.168.1.0/24 | 192.168.1.1 |
 
-### TCP/IP Model
+### Services and Configuration
 
-- Application
-- Transport
-- Internet
-- Network Access
+- Configured router interfaces for two separate networks.
+- Configured DHCP pools for automatic IP assignment.
+- Configured default gateways for both networks.
+- Tested communication between connected devices.
 
-## 3. Important Networking Devices
+### Testing Performed
 
-| Device | Main Function |
-|---|---|
-| Router | Connects different IP networks |
-| Switch | Forwards Ethernet frames using MAC addresses |
-| Hub | Repeats incoming signals to connected ports |
-| NIC | Provides a network interface to a device |
+- Verified DHCP address assignment.
+- Tested communication between PCs in the same LAN.
+- Tested communication between PCs in different LANs.
+- Checked network interface status.
+- Investigated connectivity problems.
 
-## 4. IP Address vs MAC Address
 
-**IP Address:** A logical address used for communication between networks.
 
-**MAC Address:** A link-layer address used for delivery over an Ethernet network.
+## Skills Practised
 
-## 5. Important Protocols
+- Basic network design
+- IP addressing and subnet masks
+- DHCP configuration
+- Router interface configuration
+- LAN communication
+- Basic network troubleshooting
+- Cisco Packet Tracer
 
-| Protocol | Purpose |
-|---|---|
-| ARP | Resolves IPv4 addresses to MAC addresses on a local network |
-| DHCP | Automatically assigns IP configuration |
-| DNS | Resolves domain names to IP addresses |
-| TCP | Provides reliable, ordered transport |
-| UDP | Provides connectionless transport |
-| IP | Provides logical addressing and packet forwarding |
+## Project Files
 
-## 6. DHCP Process
-
-DHCP uses four main steps:
-
-1. Discover
-2. Offer
-3. Request
-4. Acknowledgment
-
-This process is commonly called DORA.
-
-## 7. Practical Lab Observations
-
-### Router Configuration
-
-Record the router interface configuration used in the lab here.
-
-### DHCP Configuration
-
-Record the DHCP pools, network addresses, default gateways, and excluded addresses here.
-
-### Connectivity Tests
-
-| Test | Result |
-|---|---|
-| PC to PC in same LAN | [Write your result] |
-| PC to PC in different LAN | [Write your result] |
-| DHCP address assignment | [Write your result] |
-
-## 8. Troubleshooting
-
-Record the problems encountered and how you diagnosed them.
-
-| Problem | Investigation | Solution |
-|---|---|---|
-| PC did not receive an IP address | Checked DHCP configuration | Configured the correct DHCP pool |
-| Interface was down | Checked interface status and connection | Connected and enabled the interface |
-
-## 9. What I Learned
-
-Write your own explanation:
-
-- How devices communicate inside a LAN.
-- Why a router is needed to connect different networks.
-- How DHCP assigns IP addresses.
-- How IP and MAC addresses work together.
-- How to perform basic connectivity troubleshooting.
+- `lab.pkt` — Packet Tracer project.
+- `topology.png` — Network topology diagram.
+- `lab-notes.md` — Technical explanations and observations.
+- `screenshots/` — Evidence of configurations and tests.
 
