@@ -12,8 +12,11 @@ The goal is to develop practical knowledge of computer networks, understand how 
 Tools Used
 
 Cisco Packet Tracer
+
 Linux Terminal
+
 Wireshark
+
 Git and GitHub
 
 
